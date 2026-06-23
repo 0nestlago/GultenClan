@@ -1,0 +1,43 @@
+# GultenClan Ana Yapılandırma Dosyası
+
+language: tr
+
+clan:
+  # Klan kurma ücreti
+  creation-cost: 5000.0
+  # Klan başlangıç üye limiti
+  base-member-limit: 10
+  # Her seviyede artacak üye limiti
+  member-limit-per-level: 2
+  # İsim uzunluk sınırları
+  min-name-length: 3
+  max-name-length: 16
+  # Tag uzunluk sınırları
+  min-tag-length: 3
+  max-tag-length: 5
+
+claim:
+  # Klan claim fiyatı çarpanı (Örn: Normal claim 100 ise klan claimi 150 olur)
+  price-multiplier: 1.5
+
+level:
+  # Seviye atlamak için gereken EXP formülü: base-exp * (level ^ multiplier)
+  base-exp: 1000
+  multiplier: 1.5
+  max-level: 10
+  # EXP Kazanma Yolları
+  exp-sources:
+    mob-kill: 5      # Canavar öldürme başına
+    block-break: 1   # Değerli blok kırma başına (Elmas, Zümrüt vb.)
+    deposit: 0.1     # Bankaya yatırılan her 1 birim para için
+
+upgrades:
+  # Seviyelere göre açılan klan içi efektler
+  effects:
+    3: "FAST_DIGGING:1"  # Seviye 3'te Haste 1
+    5: "SPEED:1"         # Seviye 5'te Speed 1
+    8: "REGENERATION:1"  # Seviye 8'de Regen 1
+
+pvp:
+  # Klan içi dost ateşi varsayılan olarak kapalı mı?
+  friendly-fire-default: false

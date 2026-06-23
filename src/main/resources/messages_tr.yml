@@ -1,0 +1,122 @@
+prefix: "&8[&6Klan&8] &7"
+no-permission: "&cBu işlemi yapmak için yetkiniz yok!"
+player-only: "&cBu komutu sadece oyuncular kullanabilir."
+not-in-clan: "&cŞu anda bir klanda değilsiniz."
+already-in-clan: "&cZaten bir klandasınız! Önce ayrılmanız gerekiyor."
+not-clan-owner: "&cBu işlemi yapmak için klan lideri olmanız gerekiyor."
+not-officer-or-owner: "&cBu işlemi yapmak için en az klan subayı olmanız gerekiyor."
+clan-not-found: "&c'%clan%' adında bir klan bulunamadı."
+player-not-found: "&cOyuncu bulunamadı."
+player-not-in-clan: "&c%player% bu klanda değil."
+
+# Klan Oluşturma
+clan-creation-cost: "&cKlan kurmak için &e%amount% &cparaya ihtiyacınız var. Mevcut: &e%balance%"
+clan-name-too-short: "&cKlan ismi en az %min% karakter olmalıdır."
+clan-name-too-long: "&cKlan ismi en fazla %max% karakter olmalıdır."
+clan-tag-too-short: "&cKlan etiketi en az %min% karakter olmalıdır."
+clan-tag-too-long: "&cKlan etiketi en fazla %max% karakter olmalıdır."
+clan-name-taken: "&cBu klan ismi zaten alınmış."
+clan-tag-taken: "&cBu klan etiketi zaten alınmış."
+clan-created: "&aKlan başarıyla oluşturuldu! Etiket: &e%tag% &aİsim: &e%name%"
+
+# Para
+no-money: "&cBu işlem için yeterli paranız yok. Gereken: &e%amount%"
+
+# Klan Dağıtma
+clan-disbanded: "&cKlan dağıtıldı! Tüm üyeler klanınızdan ayrıldı."
+
+# Davet
+invite-sent: "&a%player% adlı oyuncuya klan daveti gönderildi."
+invite-received: "&e%clan% klanından davet aldınız! Katılmak için: &a/clan join %clan%"
+invite-already-sent: "&cBu oyuncuya zaten davet gönderildi."
+no-invite: "&cBu klandan bir davetiniz bulunmuyor."
+invite-expired: "&cDavetin süresi doldu."
+
+# Katılma / Ayrılma
+joined-clan: "&a%clan% klanına başarıyla katıldınız! Hoş geldiniz."
+left-clan: "&cKlandan ayrıldınız."
+member-joined: "&a%player% klanınıza katıldı!"
+member-left: "&e%player% klanınızdan ayrıldı."
+
+# Atma
+kicked: "&cKlandan atıldınız!"
+player-kicked: "&e%player% &cklandan atıldı."
+kick-owner: "&cKlan liderini atamazsınız."
+kick-self: "&cKendinizi atamazsınız."
+
+# Banka
+bank-deposit: "&aKlan bankasına &e%amount% &ayatırdınız. Yeni bakiye: &e%balance%"
+bank-withdraw: "&aKlan bankasından &e%amount% &açektiniz. Yeni bakiye: &e%balance%"
+bank-balance: "&eKlan Bankası Bakiyesi: &a%balance%"
+not-enough-bank: "&cKlan bankasında yeterli bakiye yok! Mevcut: &e%balance%"
+invalid-amount: "&cGeçersiz miktar."
+
+# PvP
+pvp-enabled: "&cKlan içi dost ateşi &4AÇILDI! &cKlan üyeleri birbirlerine saldırabilir."
+pvp-disabled: "&aKlan içi dost ateşi &2KAPATILDI. &aKlan üyeleri birbirlerine zarar veremez."
+pvp-blocked: "&cKlan arkadaşınıza saldıramazsınız! (Dost ateşi kapalı)"
+
+# Sohbet
+chat-enabled: "&aKlan sohbeti &2AÇILDI. &7Yazı klan üyelerine gidecek."
+chat-disabled: "&cKlan sohbeti &4KAPATILDI. &7Normal sohbete döndünüz."
+chat-not-in-clan: "&cBir klanda olmadığınız için klan sohbeti kapatıldı."
+
+# Seviye
+level-up: "&aTebrikler! Klanınız &eSeviye %level% &aoldu! Yeni özellikler açıldı."
+
+# Rütbe
+rank-updated: "&a%player% adlı oyuncunun rütbesi &e%rank% &aolarak güncellendi."
+rank-invalid: "&cGeçersiz rütbe! Kullanılabilir: &eMEMBER, OFFICER"
+
+# Klan Bilgisi (info komutu)
+clan-info-header: "&e════════ &6%name% &e[&6%tag%&e] &e════════"
+clan-info-level: "  &7Seviye: &e%level% &7(&e%exp%&7/&e%next_exp% &7EXP)"
+clan-info-bank: "  &7Banka: &a%bank%"
+clan-info-owner: "  &7Lider: &e%owner%"
+clan-info-members: "  &7Üyeler (%count%/%max%): &f%members%"
+clan-info-pvp: "  &7Dost Ateşi: %status%"
+clan-info-footer: "&e══════════════════════════"
+
+# Üyeler listesi
+members-header: "&e══ &6%name% &7- Üyeler &e══"
+members-entry: "  %rank_icon% &f%player% &8(&7%rank%&8)"
+members-footer: "&e══════════════════"
+rank-icon-owner: "&6★"
+rank-icon-officer: "&e◆"
+rank-icon-member: "&7●"
+
+# Top (Sıralama)
+top-header: "&e════ &6Klan Sıralaması &e════"
+top-entry: "  &e#%rank% &6%name% &8[&6%tag%&8] &7- Seviye &e%level%"
+top-footer: "&e════════════════════════"
+top-empty: "&cHenüz sıralamada klan bulunmuyor."
+
+# Upgrade (Seviye Bilgisi)
+upgrade-header: "&e══ &6Klan Geliştirme &e══"
+upgrade-level: "  &7Mevcut Seviye: &e%level%"
+upgrade-exp: "  &7EXP: &e%exp% &7/ &e%next_exp%"
+upgrade-max: "  &aKlan maksimum seviyeye ulaştı!"
+upgrade-effects: "  &7Aktif Etkiler: &e%effects%"
+upgrade-footer: "&e═══════════════════"
+
+# Yardım Menüsü
+command-help:
+  - "&e══════ &6GultenKlan Komutları &e══════"
+  - "&6/clan &7- Klan bilginizi gösterir."
+  - "&6/clan create <etiket> <isim> &7- Yeni klan kurar."
+  - "&6/clan disband &7- Klanı dağıtır. (Sadece lider)"
+  - "&6/clan invite <oyuncu> &7- Oyuncuya davet gönderir."
+  - "&6/clan join <klan> &7- Klana katılır."
+  - "&6/clan leave &7- Klandan ayrılır."
+  - "&6/clan kick <oyuncu> &7- Oyuncuyu klanıdan atar."
+  - "&6/clan info [klan] &7- Klan bilgilerini gösterir."
+  - "&6/clan members &7- Klan üyelerini listeler."
+  - "&6/clan bank deposit <miktar> &7- Bankaya para yatırır."
+  - "&6/clan bank withdraw <miktar> &7- Bankadan para çeker."
+  - "&6/clan bank balance &7- Klan bakiyesini gösterir."
+  - "&6/clan pvp &7- Dost ateşini açar/kapatır. (Lider)"
+  - "&6/clan chat &7- Klan sohbet modunu açar/kapatır."
+  - "&6/clan upgrade &7- Seviye ve geliştirme bilgisini gösterir."
+  - "&6/clan top &7- En yüksek seviyeli klanları listeler."
+  - "&6/clan setrank <oyuncu> <MEMBER|OFFICER> &7- Rütbe verir."
+  - "&e══════════════════════════════"
