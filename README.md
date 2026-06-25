@@ -51,6 +51,11 @@ GultenClan allows players to form clans, deposit money to a shared bank, level u
   - `gultenclan.admin` - Admin bypass and commands (Default: OP)
 
 ---
+
+### 🐛 Issues & Support
+Found a bug or have a feature request? Please use the [GitHub Issues](https://github.com/0nestlago/GultenClan/issues) page to report it.
+
+---
 ---
 
 ## 🇹🇷 Türkçe
@@ -98,3 +103,8 @@ GultenClan, oyuncuların klanlar kurmasına, ortak bir bankaya para yatırmasın
 - **Yetkiler (Permissions):**
   - `gultenclan.use` - Temel klan komutlarını kullanma izni (Varsayılan: Herkes)
   - `gultenclan.admin` - Yönetici komutları ve bypass yetkisi (Varsayılan: OP)
+
+---
+
+### 🐛 Hata Bildirimi & Destek
+Bir hata (bug) bulduysanız veya yeni bir özellik öneriniz varsa, lütfen [GitHub Issues](https://github.com/0nestlago/GultenClan/issues) sayfasını kullanarak bildirin.
