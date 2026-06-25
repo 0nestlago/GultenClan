@@ -47,11 +47,12 @@ public class ClanChatListener implements Listener {
         }
     }
 
-    @EventHandler
+    @EventHandler(priority = org.bukkit.event.EventPriority.LOWEST)
     public void onChat(AsyncChatEvent event) {
         Player player = event.getPlayer();
         if (!clanChatToggled.contains(player.getUniqueId())) return;
 
+        // LOWEST priority ile iptal ediyoruz — DiscordSRV (NORMAL/HIGH) mesajı görmez
         event.setCancelled(true);
 
         ClanManager.Clan clan = clanManager.getPlayerClan(player.getUniqueId());
