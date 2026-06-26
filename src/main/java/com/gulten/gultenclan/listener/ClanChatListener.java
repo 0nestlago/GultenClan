@@ -2,8 +2,7 @@ package com.gulten.gultenclan.listener;
 
 import com.gulten.gultenclan.GultenClan;
 import com.gulten.gultenclan.manager.ClanManager;
-import io.papermc.paper.event.player.AsyncChatEvent;
-import net.kyori.adventure.text.serializer.plain.PlainTextComponentSerializer;
+import org.bukkit.event.player.AsyncPlayerChatEvent;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -48,7 +47,7 @@ public class ClanChatListener implements Listener {
     }
 
     @EventHandler(priority = org.bukkit.event.EventPriority.LOWEST)
-    public void onChat(AsyncChatEvent event) {
+    public void onChat(AsyncPlayerChatEvent event) {
         Player player = event.getPlayer();
         if (!clanChatToggled.contains(player.getUniqueId())) return;
 
@@ -62,7 +61,7 @@ public class ClanChatListener implements Listener {
             return;
         }
 
-        String message = PlainTextComponentSerializer.plainText().serialize(event.message());
+        String message = event.getMessage();
         String format = plugin.getMessageManager().getPrefix() +
                 "§8[§6Klan§8] §e" + player.getName() + "§8: §f" + message;
 
